@@ -2,6 +2,15 @@
 
 A free, unofficial animated companion app for **Starlit Archive: Idle Collector**.
 
+## [⬇ Download Starlit Companion for Windows (Beta.16)](https://github.com/HeavenlyAegis/Starlit-Companion/releases/download/v1.3.1-beta.16/StarlitCompanion-1.3.1-beta.16-full.zip)
+
+**New users:** Download the full installer ZIP (350 MiB). The other release assets are used by the Companion updater; you do not need them.
+
+- [Installation and beta release notes](https://github.com/HeavenlyAegis/Starlit-Companion/releases/tag/v1.3.1-beta.16)
+- [Steam guide and feature walkthrough](https://steamcommunity.com/sharedfiles/filedetails/?id=3867620696)
+
+**Supported game:** version 1.3.1 (Steam build 27809842), 64-bit Windows 11. Windows 10 and Linux/Proton are not confirmed for this release.
+
 Visit [Releases](https://github.com/HeavenlyAegis/Starlit-Companion/releases) for available beta builds and installation instructions. Check the supported game version before installing. Close the game and Companion before installing or removing a build.
 
 Companion prepares game-derived artwork locally from your own installation; no original game archive is distributed. It is not endorsed or supported by the game developer.
